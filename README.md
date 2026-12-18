@@ -47,7 +47,3 @@ NutriWeb/
 ├── docs/
 │   └── screenshots/      # Capturas para la documentación
 └── README.md
-
-**⭐ Si te gustó el proyecto, dejá una estrella en GitHub ⭐**
-
-</div>
