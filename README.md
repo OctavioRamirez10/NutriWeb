@@ -1,180 +1,52 @@
-# 🌿 NutriWeb — Sitio Web Nutricionista Eve Romero
+# 🌿 NutriWeb — Sitio Web para Nutricionista 
 
-<div align="center">
+Landing page profesional, rápida y 100% responsiva desarrollada para el consultorio de la nutricionista **Eve Romero**. Construida con **HTML5, CSS3 y JavaScript ES6+ vanilla**, sin dependencias de frameworks ni pasos de compilación.
 
-![NutriWeb Hero](docs/screenshots/hero.png)
+[![Demo en vivo](https://img.shields.io/badge/Demo-En%20vivo-2d6a4f?style=for-the-badge)](https://octavioramirez10.github.io/NutriWeb/)
+[![Licencia MIT](https://img.shields.io/badge/Licencia-MIT-6fcf97?style=for-the-badge)](#licencia)
+[![Stack](https://img.shields.io/badge/Stack-HTML%20%7C%20CSS%20%7C%20JS-1a2e1e?style=for-the-badge)](#tecnologías)
 
-**Landing page profesional y completamente funcional para la nutricionista Eve Romero.**  
-Diseño premium, 100% responsivo, sin dependencias de frameworks — puro HTML + CSS + JS.
-
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/es/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/es/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/es/docs/Web/JavaScript)
-[![Google Fonts](https://img.shields.io/badge/Google_Fonts-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://fonts.google.com/)
-
-[🌐 Ver Demo](https://octavioramirez10.github.io/NutriWeb/) · [📋 Reportar Bug](https://github.com/OctavioRamirez10/NutriWeb/issues) · [✨ Sugerir Feature](https://github.com/OctavioRamirez10/NutriWeb/issues)
-
-</div>
+[Ver Demo](https://octavioramirez10.github.io/NutriWeb/) · [Reportar Bug](https://github.com/OctavioRamirez10/NutriWeb/issues/new?labels=bug) · [Sugerir Feature](https://github.com/OctavioRamirez10/NutriWeb/issues/new?labels=enhancement)
 
 ---
 
 ## 📸 Capturas de Pantalla
 
-### 🦸 Hero — Primera impresión
-![Hero Section](docs/screenshots/hero.png)
+| Sección | Vista previa | Descripción |
+| :--- | :--- | :--- |
+| **Hero** | ![Hero](docs/screenshots/hero.png) | Pantalla completa con fotografía de alimentos saludables, overlay oscuro, titular serif y estadísticas animadas. |
+| **Servicios** | ![Servicios](docs/screenshots/servicios.png) | Cards con efecto *tilt* 3D al hover, precios visibles y plan destacado en verde oscuro. |
 
-> Hero a pantalla completa con foto de alimentos saludables, overlay oscuro, titular serif enorme y estadísticas animadas.
-
-### 🛍️ Servicios
-![Services Section](docs/screenshots/services.png)
-
-> Cards de servicios con efecto hover 3D, card destacada en verde oscuro y precios visibles.
+> Guardá las capturas reales en `docs/screenshots/hero.png` y `docs/screenshots/servicios.png` para que carguen en GitHub.
 
 ---
 
 ## ✨ Características
 
-| Feature | Descripción |
-|---|---|
-| 🎨 **Diseño Premium** | Paleta curada (verde oscuro + coral + mint), tipografía Playfair Display + Inter |
-| 📱 **100% Responsivo** | Mobile-first, con menú hamburguesa y layouts adaptativos |
-| ⚡ **Sin Dependencias** | Cero frameworks, cero npm install — abrís el `.html` y ya funciona |
-| 🎬 **Animaciones** | Parallax en hero, fade-in en scroll, contador animado en estadísticas |
-| ✅ **Formulario Validado** | Validación en tiempo real con mensajes en español, spinner y toast |
-| 🧭 **Navbar Inteligente** | Transparente en hero, blanca al hacer scroll, links activos por sección |
-| 💬 **WhatsApp Flotante** | Botón fijo con link directo, aparece al hacer scroll |
-| 🔝 **Volver Arriba** | Botón flotante que aparece al bajar 600px |
-| 🃏 **Card Tilt 3D** | Efecto perspectiva en las cards de servicios al hacer hover |
-| 🖱️ **Scroll Personalizado** | Scrollbar verde en Chrome/Safari |
+| Característica | Descripción |
+| :--- | :--- |
+| 🎨 **Diseño Editorial** | Paleta curada (verde oscuro, coral y mint) con tipografía **Playfair Display** + **Inter**. |
+| 📱 **100% Responsivo** | Enfoque *mobile-first*, menú hamburguesa animado y grilla adaptativa. |
+| ⚡ **Cero Dependencias** | Sin frameworks ni `npm install`; listo para abrir o publicar en hosting estático. |
+| 🎬 **Microinteracciones** | Parallax sutil en hero, *fade-in* con `IntersectionObserver` y contadores animados (`500+`, `8+`, `98%`). |
+| ✅ **Formulario Validado** | Validación en tiempo real en español, estado de carga y notificación *toast*. |
+| 🧭 **Navbar Inteligente** | Transparente sobre el hero, sólida al hacer scroll y *scroll-spy* por sección. |
+| 💬 **Accesos Flotantes** | Botón directo a WhatsApp y acción *Volver arriba* (visible tras 600 px de scroll). |
+| 🃏 **Card Tilt 3D** | Perspectiva dinámica en las cards de servicios mediante `mousemove`. |
+| 🖱️ **Scroll Personalizado** | Barra de desplazamiento estilizada en navegadores compatibles. |
 
 ---
 
 ## 🗂️ Estructura del Proyecto
 
-```
+```text
 NutriWeb/
-├── index.html          # Estructura HTML completa
-├── styles.css          # Estilos CSS (sin frameworks)
-├── app.js              # JavaScript vanilla (interactividad)
+├── index.html            # Estructura semántica y accesibilidad ARIA
+├── styles.css            # Variables CSS, Grid, Flexbox y animaciones
+├── app.js                # Lógica interactiva en JavaScript vanilla
 ├── docs/
-│   └── screenshots/    # Capturas para el README
+│   └── screenshots/      # Capturas para la documentación
 └── README.md
-```
-
----
-
-## 🚀 Uso
-
-### Opción 1 — Abrir directamente (más fácil)
-
-```bash
-# Simplemente abrí el archivo en tu navegador
-# Doble clic en index.html
-# O en la barra de direcciones del navegador:
-file:///ruta/a/NutriWeb/index.html
-```
-
-### Opción 2 — Servidor local con Python
-
-```bash
-# Python 3
-python -m http.server 3000
-
-# Luego abrí: http://localhost:3000
-```
-
-### Opción 3 — Live Server (VS Code)
-
-```
-1. Instalá la extensión "Live Server" en VS Code
-2. Click derecho en index.html → "Open with Live Server"
-```
-
----
-
-## 🏗️ Secciones del Sitio
-
-| # | Sección | Descripción |
-|---|---|---|
-| 1 | **Navbar** | Fija, glassmorphism, cambia de color al scrollear |
-| 2 | **Hero** | Pantalla completa, imagen + overlay, estadísticas animadas |
-| 3 | **Sobre Mí** | Foto de la nutricionista, highlights con checks |
-| 4 | **Servicios** | 4 cards — Consulta Inicial, Plan Mensual, Deportiva, Familiar |
-| 5 | **¿Cómo Funciona?** | 4 pasos numerados |
-| 6 | **Testimonios** | 3 cards con fotos y reseñas |
-| 7 | **Contacto** | Info de contacto + formulario validado |
-| 8 | **Footer** | Links, servicios, contacto |
-
----
-
-## 🎨 Paleta de Colores
-
-| Color | HEX | Uso |
-|---|---|---|
-| 🟢 Verde Oscuro | `#1a2e1e` | Fondo footer, card destacada |
-| 🌿 Verde Medio | `#2d6a4f` | Botones, acentos, links |
-| 🍃 Mint | `#6fcf97` | Palabra "salud" en hero, checks |
-| 🪸 Coral | `#f4735a` | CTA principal, badge, punto |
-| 🏔️ Fondo Claro | `#f7faf8` | Secciones alternas |
-
----
-
-## 🧠 Funcionalidades JavaScript
-
-```js
-✅ Navbar scroll (transparente → blanca)
-✅ Menú hamburguesa mobile con animación
-✅ Smooth scroll a secciones
-✅ Scroll-spy (active links según sección visible)
-✅ Animaciones fade-in en scroll (IntersectionObserver)
-✅ Contador animado de estadísticas (500+, 8+, 98%)
-✅ Parallax sutil en imagen del hero
-✅ Validación en tiempo real del formulario
-✅ Toast notification al enviar
-✅ Card tilt 3D con mousemove
-✅ Botón WhatsApp flotante
-✅ Botón "Volver arriba"
-```
-
----
-
-## 📱 Responsivo
-
-| Breakpoint | Layout |
-|---|---|
-| `> 1024px` | 4 columnas en servicios |
-| `768px – 1024px` | 2 columnas en servicios |
-| `< 900px` | Grid de 1 columna, stacked |
-| `< 640px` | Mobile — menú hamburguesa |
-
----
-
-## 🛠️ Tecnologías
-
-- **HTML5** — Semántico, accesible, con atributos ARIA
-- **CSS3** — Variables CSS, Grid, Flexbox, animaciones, `backdrop-filter`
-- **JavaScript ES6+** — Vanilla JS, IntersectionObserver, no jQuery
-- **Google Fonts** — Playfair Display (serif) + Inter (sans-serif)
-- **Unsplash** — Imágenes de alta calidad libres de derechos
-- **Pravatar** — Avatares de ejemplo para testimonios
-
----
-
-## 👤 Autor
-
-**Octavio Ramirez**
-
-[![GitHub](https://img.shields.io/badge/GitHub-OctavioRamirez10-181717?style=for-the-badge&logo=github)](https://github.com/OctavioRamirez10)
-
----
-
-## 📄 Licencia
-
-Este proyecto está bajo la licencia **MIT** — podés usarlo libremente con atribución.
-
----
-
-<div align="center">
 
 **⭐ Si te gustó el proyecto, dejá una estrella en GitHub ⭐**
 
